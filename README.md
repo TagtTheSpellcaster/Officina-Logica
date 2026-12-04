@@ -12,6 +12,8 @@
 
 Funziona interamente nel browser: è un unico file HTML, con font e script incorporati, che non carica nulla da Internet e si può usare anche senza connessione.
 
+[Puoi usarla qui](https://tagtthespellcaster.github.io/Officina-Logica/)
+
 ## Contenuto
 
 | Sezione | Descrizione |
