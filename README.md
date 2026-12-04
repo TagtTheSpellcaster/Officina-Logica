@@ -4,7 +4,6 @@
 [![Licenza contenuti: CC BY-SA 4.0](https://img.shields.io/badge/licenza_contenuti-CC_BY--SA_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.it)
 ![Versione 1.2](https://img.shields.io/badge/versione-1.2-informational)
 ![HTML5, file unico](https://img.shields.io/badge/HTML5-file_unico-E34F26?logo=html5&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-senza_framework-F7DF1E?logo=javascript&logoColor=black)
 ![Dipendenze: nessuna](https://img.shields.io/badge/dipendenze-nessuna-brightgreen)
 ![Lingua: italiano](https://img.shields.io/badge/lingua-italiano-green)
 
